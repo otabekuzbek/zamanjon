@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Zaman Agency — Natija beradigan marketing</title>
+
+<!-- ====== SEO / Open Graph ====== -->
+<meta name="description" content="Zaman Agency — strategiya, dizayn va reklama orqali biznesingizni o'stiramiz. O'lchanadigan natija, sifatli lidlar va premium brending. Bepul audit oling." />
+<meta name="keywords" content="marketing agentligi, SMM, target reklama, brending, veb-sayt yaratish, Zaman Agency, O'zbekiston marketing" />
+<meta name="author" content="Zaman Agency" />
+<meta name="theme-color" content="#2680FF" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Zaman Agency — Natija beradigan marketing" />
+<meta property="og:description" content="Biznesingizni marketing orqali o'stiramiz. O'lchanadigan o'sish, sifatli lidlar va premium brending." />
+<meta property="og:locale" content="uz_UZ" />
+<meta property="og:site_name" content="Zaman Agency" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Zaman Agency — Natija beradigan marketing" />
+<meta name="twitter:description" content="Biznesingizni marketing orqali o'stiramiz." />
+
+<!-- ====== Fonts ====== -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;450;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<!-- ====== Structured Data ====== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Zaman Agency",
+  "description": "Natija beradigan marketing agentligi",
+  "url": "https://zaman.agency",
+  "areaServed": "UZ",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+998 90 000 00 00",
+    "contactType": "sales",
+    "availableLanguage": ["Uzbek", "Russian"]
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   ZAMAN AGENCY — Design system
+   Palette:  Obsidian #060910 · Deep Slate #0C1322
+             Zaman Blue #2680FF · Sky #6FA8FF · Cobalt #1B4DE0
+             Frost #EAF0FF · Slate Mist #8A97B0 · Positive #34D399
+   Type:     Space Grotesk (display) · Inter (body) · JetBrains Mono (data)
+   Signature: live "growth dashboard" — measurable results over time
+   ============================================================ */
+
+:root{
+  --obsidian:#060910;
+  --slate:#0C1322;
+  --slate-2:#0E1626;
+  --blue:#2680FF;
+  --sky:#6FA8FF;
+  --cobalt:#1B4DE0;
+  --frost:#EAF0FF;
+  --mist:#8A97B0;
+  --positive:#34D399;
+
+  /* themed tokens (dark default) */
+  --bg:var(--obsidian);
+  --bg-soft:#080C16;
+  --surface:rgba(255,255,255,.035);
+  --surface-2:rgba(255,255,255,.055);
+  --border:rgba(255,255,255,.09);
+  --border-strong:rgba(255,255,255,.16);
+  --text:var(--frost);
+  --text-dim:#B7C2D8;
+  --muted:var(--mist);
+  --shadow:0 30px 80px -20px rgba(2,8,24,.8);
+  --glow:0 0 60px -10px rgba(38,128,255,.55);
+  --ring:rgba(111,168,255,.6);
+
+  --maxw:1200px;
+  --r-sm:12px; --r:18px; --r-lg:26px; --r-xl:34px;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font-display:"Space Grotesk",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,monospace;
+}
+
+[data-theme="light"]{
+  --bg:#F5F8FD;
+  --bg-soft:#EEF3FB;
+  --surface:rgba(255,255,255,.75);
+  --surface-2:#ffffff;
+  --border:rgba(12,20,40,.10);
+  --border-strong:rgba(12,20,40,.18);
+  --text:#0A1220;
+  --text-dim:#33405A;
+  --muted:#5C6982;
+  --shadow:0 30px 70px -28px rgba(20,40,90,.28);
+  --glow:0 0 60px -14px rgba(38,128,255,.35);
+  --ring:rgba(38,128,255,.5);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--font-body);
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+  letter-spacing:-.01em;
+  overflow-x:hidden;
+  transition:background .5s var(--ease),color .5s var(--ease);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+::selection{background:var(--blue);color:#fff}
+
+/* ===== Ambient background (fixed) ===== */
+.bg-fx{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.bg-fx .blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;mix-blend-mode:screen}
+[data-theme="light"] .bg-fx .blob{opacity:.35;mix-blend-mode:normal}
+.blob.b1{width:620px;height:620px;background:radial-gradient(circle,var(--blue),transparent 65%);top:-180px;left:-120px;animation:drift 22s var(--ease) infinite alternate}
+.blob.b2{width:520px;height:520px;background:radial-gradient(circle,var(--cobalt),transparent 60%);top:30%;right:-160px;animation:drift 28s var(--ease) infinite alternate-reverse}
+.blob.b3{width:480px;height:480px;background:radial-gradient(circle,#3a6bff,transparent 62%);bottom:-160px;left:35%;animation:drift 26s var(--ease) infinite alternate}
+@keyframes drift{to{transform:translate3d(60px,-40px,0) scale(1.12)}}
+.grid-fx{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 10%,transparent 75%);
+  -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 10%,transparent 75%);
+  opacity:.6}
+.grain{position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ===== Preloader ===== */
+#preloader{position:fixed;inset:0;z-index:10000;background:var(--bg);display:grid;place-items:center;transition:opacity .6s var(--ease),visibility .6s}
+#preloader.hide{opacity:0;visibility:hidden}
+.pre-mark{display:flex;flex-direction:column;align-items:center;gap:18px}
+.pre-bar{width:130px;height:3px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.pre-bar i{display:block;height:100%;width:40%;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--sky));animation:load 1.1s var(--ease) infinite}
+@keyframes load{0%{transform:translateX(-120%)}100%{transform:translateX(360%)}}
+
+/* ===== Scroll progress ===== */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:1000;background:linear-gradient(90deg,var(--blue),var(--sky));box-shadow:0 0 12px var(--blue)}
+
+/* ===== Logo mark ===== */
+.logo{display:flex;align-items:center;gap:11px}
+.logo svg{width:30px;height:auto;flex:none}
+.logo .word{display:flex;flex-direction:column;line-height:1}
+.logo .word b{font-family:var(--font-display);font-weight:700;font-size:18px;letter-spacing:.02em}
+.logo .word span{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.34em;color:var(--muted);margin-top:3px}
+
+/* ===== Buttons ===== */
+.btn{position:relative;display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;
+  padding:14px 24px;border-radius:99px;transition:.35s var(--ease);white-space:nowrap;letter-spacing:-.01em}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--cobalt));color:#fff;box-shadow:0 12px 30px -8px rgba(38,128,255,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 44px -8px rgba(38,128,255,.7)}
+.btn-primary::after{content:"";position:absolute;inset:0;border-radius:99px;background:linear-gradient(135deg,rgba(255,255,255,.3),transparent 45%);opacity:.5}
+.btn-ghost{background:var(--surface);border:1px solid var(--border-strong);color:var(--text);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--sky);background:var(--surface-2)}
+.btn-lg{padding:17px 32px;font-size:16px}
+
+/* ===== Layout ===== */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;width:100%}
+section{position:relative;padding:clamp(72px,9vw,128px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:12px;font-weight:500;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--sky);
+  padding:7px 14px;border:1px solid var(--border);border-radius:99px;background:var(--surface);margin-bottom:22px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.sec-head{max-width:680px;margin-bottom:54px}
+.sec-head.center{margin-inline:auto;text-align:center}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.05;letter-spacing:-.03em}
+h2{font-size:clamp(30px,4.4vw,50px)}
+.sec-head p{color:var(--muted);font-size:clamp(16px,1.6vw,19px);margin-top:18px;line-height:1.6}
+.grad-text{background:linear-gradient(120deg,var(--sky),var(--blue) 55%,var(--cobalt));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ===== Header ===== */
+header{position:fixed;top:0;left:0;right:0;z-index:900;transition:.4s var(--ease)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 24px;max-width:1240px;margin:0 auto}
+header.scrolled .nav{padding:12px 24px}
+header.scrolled{background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid var(--border)}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font-size:15px;color:var(--text-dim);font-weight:500;position:relative;transition:.25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--blue);transition:width .3s var(--ease);border-radius:2px}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--text)}
+.nav-right{display:flex;align-items:center;gap:14px}
+.theme-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;transition:.3s var(--ease)}
+.theme-btn:hover{border-color:var(--sky);transform:rotate(20deg)}
+.theme-btn svg{width:19px;height:19px}
+.burger{display:none;flex-direction:column;gap:5px;width:42px;height:42px;border-radius:12px;border:1px solid var(--border);background:var(--surface);align-items:center;justify-content:center}
+.burger span{width:18px;height:2px;background:var(--text);border-radius:2px;transition:.3s var(--ease)}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* mobile menu */
+.mobile-menu{position:fixed;inset:0;z-index:899;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  display:flex;flex-direction:column;justify-content:center;gap:8px;padding:0 32px;transform:translateX(100%);transition:.45s var(--ease);visibility:hidden}
+.mobile-menu.open{transform:translateX(0);visibility:visible}
+.mobile-menu a{font-family:var(--font-display);font-size:30px;font-weight:600;padding:12px 0;border-bottom:1px solid var(--border);color:var(--text)}
+.mobile-menu .btn{margin-top:24px;justify-content:center}
+
+/* ===== Hero ===== */
+.hero{padding-top:150px;padding-bottom:80px;min-height:100vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;width:100%}
+.hero h1{font-size:clamp(38px,6vw,72px);font-weight:700;letter-spacing:-.04em}
+.hero h1 .hl{position:relative;white-space:nowrap}
+.hero h1 .hl svg{position:absolute;left:0;bottom:-10px;width:100%;height:14px;overflow:visible}
+.hero h1 .hl svg path{stroke:var(--blue);stroke-width:5;fill:none;stroke-linecap:round;
+  stroke-dasharray:520;stroke-dashoffset:520;filter:drop-shadow(0 2px 8px rgba(38,128,255,.6))}
+.reveal.in .hero h1 .hl svg path,.hero.in .hl svg path{animation:draw 1.1s .9s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero p.lead{font-size:clamp(17px,1.9vw,21px);color:var(--text-dim);max-width:540px;margin:26px 0 34px;line-height:1.55}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;align-items:center;gap:26px;margin-top:44px;flex-wrap:wrap}
+.trust .t-item{display:flex;flex-direction:column;gap:2px}
+.trust .t-item b{font-family:var(--font-mono);font-size:22px;font-weight:600;color:var(--text)}
+.trust .t-item span{font-size:12.5px;color:var(--muted)}
+.trust .divider{width:1px;height:34px;background:var(--border)}
+
+/* ===== Hero dashboard (signature) ===== */
+.dash{position:relative;border-radius:var(--r-xl);padding:24px;
+  background:linear-gradient(165deg,var(--surface-2),var(--surface));
+  border:1px solid var(--border-strong);box-shadow:var(--shadow),var(--glow);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  animation:floaty 7s var(--ease) infinite}
+@keyframes floaty{50%{transform:translateY(-14px)}}
+.dash::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
+  background:linear-gradient(135deg,var(--sky),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;opacity:.6;pointer-events:none}
+.dash-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.dash-top .lbl{font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.live{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-family:var(--font-mono);color:var(--positive)}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--positive);box-shadow:0 0 0 0 var(--positive);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.dash .kpi-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.kpi{padding:14px;border-radius:var(--r-sm);background:var(--surface);border:1px solid var(--border)}
+.kpi .k-lbl{font-size:11.5px;color:var(--muted);margin-bottom:6px}
+.kpi .k-val{font-family:var(--font-mono);font-size:24px;font-weight:600}
+.kpi .k-up{font-size:12px;color:var(--positive);display:inline-flex;align-items:center;gap:3px;margin-top:3px}
+.chart-card{padding:16px;border-radius:var(--r);background:var(--surface);border:1px solid var(--border)}
+.chart-card .c-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px}
+.chart-card .c-head b{font-size:13px}
+.chart-card .c-head span{font-family:var(--font-mono);font-size:12px;color:var(--positive)}
+.spark{width:100%;height:96px;overflow:visible}
+.spark .area{fill:url(#sg)}
+.spark .line{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;
+  stroke-dasharray:600;stroke-dashoffset:600;animation:draw2 1.8s .6s var(--ease) forwards}
+@keyframes draw2{to{stroke-dashoffset:0}}
+.spark .bars rect{fill:var(--blue);opacity:.16;rx:2;transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s var(--ease) forwards}
+.float-chip{position:absolute;display:flex;align-items:center;gap:9px;padding:11px 15px;border-radius:14px;font-size:13px;font-weight:500;
+  background:var(--surface-2);border:1px solid var(--border-strong);box-shadow:var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.float-chip svg{width:16px;height:16px}
+.fc-1{top:-22px;right:18px;animation:floaty 6s .4s var(--ease) infinite}
+.fc-2{bottom:34px;left:-26px;animation:floaty 7.5s 1s var(--ease) infinite}
+.fc .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center}
+.fc-1 .ic{background:rgba(52,211,153,.16);color:var(--positive)}
+.fc-2 .ic{background:rgba(38,128,255,.16);color:var(--sky)}
+
+/* ===== Marquee ===== */
+.marquee-wrap{padding:38px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;position:relative}
+.marquee-wrap p{text-align:center;font-family:var(--font-mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:26px}
+.marquee{display:flex;gap:64px;width:max-content;animation:scroll 28s linear infinite}
+.marquee:hover{animation-play-state:paused}
+.marquee span{font-family:var(--font-display);font-size:22px;font-weight:600;color:var(--muted);opacity:.7;white-space:nowrap;transition:.3s}
+.marquee span:hover{opacity:1;color:var(--text)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.marquee-wrap::before,.marquee-wrap::after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:2}
+.marquee-wrap::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.marquee-wrap::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+
+/* ===== Stats ===== */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{padding:34px 28px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--border);position:relative;overflow:hidden;transition:.4s var(--ease)}
+.stat:hover{border-color:var(--border-strong);transform:translateY(-4px);background:var(--surface-2)}
+.stat::after{content:"";position:absolute;top:-40px;right:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,var(--blue),transparent 70%);opacity:.08}
+.stat .num{font-family:var(--font-mono);font-size:clamp(34px,4.5vw,50px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.stat .num .suf{color:var(--sky)}
+.stat .lbl{color:var(--muted);font-size:15px;margin-top:10px}
+
+/* ===== Cards generic ===== */
+.glass{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);transition:.4s var(--ease)}
+
+/* ===== Services ===== */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{padding:32px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--border);position:relative;overflow:hidden;transition:.4s var(--ease)}
+.svc::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(38,128,255,.12),transparent 55%);opacity:0;transition:.4s var(--ease)}
+.svc:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:var(--shadow)}
+.svc:hover::before{opacity:1}
+.svc:hover .svc-ic{transform:scale(1.08) rotate(-4deg);background:linear-gradient(135deg,var(--blue),var(--cobalt));color:#fff}
+.svc-ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;margin-bottom:22px;
+  background:var(--surface-2);border:1px solid var(--border);color:var(--sky);transition:.4s var(--ease)}
+.svc-ic svg{width:26px;height:26px}
+.svc h3{font-size:21px;margin-bottom:12px;position:relative}
+.svc p{color:var(--muted);font-size:15px;line-height:1.6;position:relative}
+.svc .arr{margin-top:20px;display:inline-flex;align-items:center;gap:7px;font-size:14px;color:var(--sky);font-weight:500;position:relative;opacity:.85}
+.svc:hover .arr{gap:11px}
+
+/* ===== Portfolio ===== */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:36px}
+.filter{padding:9px 20px;border-radius:99px;font-size:14px;font-weight:500;color:var(--muted);
+  border:1px solid var(--border);background:var(--surface);transition:.3s var(--ease)}
+.filter:hover{color:var(--text);border-color:var(--border-strong)}
+.filter.active{background:linear-gradient(135deg,var(--blue),var(--cobalt));color:#fff;border-color:transparent}
+.port-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.port{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--border);background:var(--surface);cursor:pointer;transition:.4s var(--ease);position:relative}
+.port:hover{transform:translateY(-6px);border-color:var(--border-strong);box-shadow:var(--shadow)}
+.port-img{height:200px;position:relative;overflow:hidden;display:grid;place-items:center}
+.port-img .big{font-family:var(--font-display);font-size:54px;font-weight:700;color:rgba(255,255,255,.92);z-index:2;mix-blend-mode:overlay}
+.port-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.45))}
+.port-tag{position:absolute;top:14px;left:14px;z-index:3;font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:99px;background:rgba(0,0,0,.4);color:#fff;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.port-result{position:absolute;bottom:14px;right:14px;z-index:3;font-family:var(--font-mono);font-weight:600;font-size:15px;color:#fff;
+  display:flex;align-items:center;gap:5px}
+.port-body{padding:22px}
+.port-body h3{font-size:19px;margin-bottom:6px}
+.port-body p{color:var(--muted);font-size:14px}
+.g1{background:linear-gradient(135deg,#2680FF,#1B4DE0)}
+.g2{background:linear-gradient(135deg,#6FA8FF,#2680FF)}
+.g3{background:linear-gradient(135deg,#1B4DE0,#0C1322)}
+.g4{background:linear-gradient(135deg,#3a6bff,#7c3aed)}
+.g5{background:linear-gradient(135deg,#2680FF,#34D399)}
+.g6{background:linear-gradient(135deg,#0ea5e9,#2680FF)}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:1100;display:grid;place-items:center;padding:24px;
+  background:rgba(3,7,18,.7);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.35s var(--ease)}
+.modal.open{opacity:1;visibility:visible}
+.modal-card{max-width:560px;width:100%;border-radius:var(--r-xl);overflow:hidden;background:var(--bg-soft);border:1px solid var(--border-strong);
+  box-shadow:var(--shadow);transform:translateY(24px) scale(.97);transition:.4s var(--ease);max-height:90vh;overflow-y:auto}
+.modal.open .modal-card{transform:none}
+.modal-hero{height:160px;display:grid;place-items:center;position:relative}
+.modal-hero .big{font-family:var(--font-display);font-size:48px;font-weight:700;color:rgba(255,255,255,.92);mix-blend-mode:overlay}
+.modal-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.4);display:grid;place-items:center;color:#fff;z-index:3}
+.modal-body{padding:30px}
+.modal-body .m-tag{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--sky)}
+.modal-body h3{font-size:26px;margin:8px 0 14px}
+.modal-body .m-desc{color:var(--text-dim);font-size:15px;line-height:1.7;margin-bottom:22px}
+.m-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.m-metrics div{padding:16px;border-radius:14px;background:var(--surface);border:1px solid var(--border);text-align:center}
+.m-metrics b{font-family:var(--font-mono);font-size:22px;color:var(--positive);display:block}
+.m-metrics span{font-size:12px;color:var(--muted)}
+
+/* ===== Case studies ===== */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.case{padding:30px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--border);transition:.4s var(--ease);position:relative;overflow:hidden}
+.case:hover{transform:translateY(-5px);border-color:var(--border-strong);box-shadow:var(--shadow)}
+.case .c-no{font-family:var(--font-mono);font-size:13px;color:var(--sky);margin-bottom:18px;letter-spacing:.1em}
+.case h3{font-size:21px;margin-bottom:20px}
+.case .row{margin-bottom:16px}
+.case .row .lbl{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:5px;display:flex;align-items:center;gap:7px}
+.case .row .lbl svg{width:13px;height:13px}
+.case .row p{font-size:14.5px;color:var(--text-dim);line-height:1.55}
+.case .res{margin-top:22px;padding-top:20px;border-top:1px solid var(--border);display:flex;align-items:center;gap:10px}
+.case .res b{font-family:var(--font-mono);font-size:28px;font-weight:600;color:var(--positive)}
+.case .res span{font-size:13px;color:var(--muted)}
+
+/* ===== Testimonials ===== */
+.t-viewport{overflow:hidden}
+.t-track{display:flex;transition:transform .6s var(--ease)}
+.t-slide{min-width:100%;padding:4px}
+.t-card{padding:44px;border-radius:var(--r-xl);background:var(--surface);border:1px solid var(--border);position:relative}
+.t-quote{font-size:24px;color:var(--blue);font-family:var(--font-display);line-height:0;margin-bottom:18px;display:block}
+.t-card blockquote{font-family:var(--font-display);font-size:clamp(20px,2.4vw,28px);font-weight:500;line-height:1.4;letter-spacing:-.02em;margin-bottom:30px}
+.t-stars{color:#FBBF24;letter-spacing:3px;margin-bottom:20px;font-size:15px}
+.t-author{display:flex;align-items:center;gap:14px}
+.t-avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-display);font-weight:700;color:#fff;font-size:19px}
+.t-author .meta b{display:block;font-size:16px}
+.t-author .meta span{font-size:13.5px;color:var(--muted)}
+.t-nav{display:flex;align-items:center;justify-content:space-between;margin-top:28px}
+.t-dots{display:flex;gap:9px}
+.t-dot{width:9px;height:9px;border-radius:50%;background:var(--border-strong);transition:.3s var(--ease);cursor:pointer}
+.t-dot.active{width:26px;border-radius:99px;background:var(--blue)}
+.t-arrows{display:flex;gap:10px}
+.t-arr{width:46px;height:46px;border-radius:50%;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;transition:.3s var(--ease)}
+.t-arr:hover{border-color:var(--sky);background:var(--surface-2);transform:scale(1.05)}
+.t-arr svg{width:18px;height:18px}
+
+/* ===== Why choose us / comparison ===== */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.cmp{padding:36px;border-radius:var(--r-xl);border:1px solid var(--border)}
+.cmp.us{background:linear-gradient(165deg,rgba(38,128,255,.14),var(--surface));border-color:var(--border-strong);position:relative;box-shadow:var(--glow)}
+.cmp.them{background:var(--surface)}
+.cmp h3{font-size:22px;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.cmp .cmp-sub{font-size:14px;color:var(--muted);margin-bottom:26px}
+.cmp ul li{display:flex;align-items:flex-start;gap:13px;padding:13px 0;border-bottom:1px solid var(--border);font-size:15px}
+.cmp ul li:last-child{border-bottom:none}
+.cmp .ic{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;flex:none;margin-top:1px}
+.cmp.us .ic{background:rgba(52,211,153,.18);color:var(--positive)}
+.cmp.them .ic{background:rgba(255,255,255,.07);color:var(--muted)}
+[data-theme="light"] .cmp.them .ic{background:rgba(0,0,0,.06)}
+.cmp.them li{color:var(--muted)}
+.guarantees{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.guar{padding:24px;border-radius:var(--r);background:var(--surface);border:1px solid var(--border);text-align:center}
+.guar .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin:0 auto 14px;background:var(--surface-2);color:var(--sky)}
+.guar b{display:block;font-size:16px;margin-bottom:5px}
+.guar span{font-size:13px;color:var(--muted)}
+
+/* ===== Process timeline ===== */
+.timeline{position:relative;max-width:760px;margin:0 auto;padding-left:8px}
+.timeline::before{content:"";position:absolute;left:27px;top:14px;bottom:14px;width:2px;background:linear-gradient(var(--blue),var(--cobalt),transparent)}
+.step{position:relative;padding:0 0 44px 78px}
+.step:last-child{padding-bottom:0}
+.step .dot{position:absolute;left:14px;top:0;width:30px;height:30px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);
+  display:grid;place-items:center;font-family:var(--font-mono);font-size:13px;font-weight:600;color:var(--sky);z-index:2;transition:.4s var(--ease)}
+.step.in .dot{background:linear-gradient(135deg,var(--blue),var(--cobalt));color:#fff;box-shadow:0 0 0 6px rgba(38,128,255,.14)}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px;line-height:1.6;max-width:520px}
+.step .tag{font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--sky);margin-bottom:6px;display:block}
+
+/* ===== FAQ ===== */
+.faq-list{max-width:780px;margin:0 auto}
+.faq-item{border:1px solid var(--border);border-radius:var(--r);margin-bottom:14px;background:var(--surface);overflow:hidden;transition:.3s var(--ease)}
+.faq-item.open{border-color:var(--border-strong);background:var(--surface-2)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 26px;text-align:left;font-family:var(--font-display);font-size:18px;font-weight:500}
+.faq-q .pm{width:30px;height:30px;border-radius:50%;border:1px solid var(--border-strong);display:grid;place-items:center;flex:none;transition:.35s var(--ease)}
+.faq-item.open .faq-q .pm{background:var(--blue);border-color:var(--blue);transform:rotate(135deg)}
+.faq-q .pm svg{width:15px;height:15px;transition:.3s}
+.faq-item.open .pm svg{color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
+.faq-a p{padding:0 26px 24px;color:var(--muted);font-size:15.5px;line-height:1.7}
+
+/* ===== Contact / Lead ===== */
+.contact{position:relative}
+.contact-card{border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--border-strong);
+  background:linear-gradient(165deg,rgba(38,128,255,.1),var(--surface));box-shadow:var(--shadow),var(--glow)}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr}
+.contact-left{padding:54px 48px;border-right:1px solid var(--border);position:relative;display:flex;flex-direction:column}
+.contact-left h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:18px}
+.contact-left p{color:var(--text-dim);font-size:16px;line-height:1.6;margin-bottom:32px}
+.contact-perks{display:flex;flex-direction:column;gap:16px;margin-top:auto}
+.perk{display:flex;align-items:center;gap:13px;font-size:15px}
+.perk .ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:rgba(52,211,153,.16);color:var(--positive);flex:none}
+.perk .ic svg{width:18px;height:18px}
+.contact-right{padding:48px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:13.5px;font-weight:500;margin-bottom:8px;color:var(--text-dim)}
+.field label .req{color:var(--blue)}
+.field input,.field select,.field textarea{width:100%;padding:14px 16px;border-radius:var(--r-sm);
+  background:var(--bg-soft);border:1px solid var(--border);color:var(--text);font-family:inherit;font-size:15px;transition:.25s var(--ease)}
+[data-theme="light"] .field input,[data-theme="light"] .field select,[data-theme="light"] .field textarea{background:#fff}
+.field textarea{resize:vertical;min-height:96px}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(38,128,255,.14)}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238A97B0' stroke-width='2'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:42px}
+.field.err input,.field.err select,.field.err textarea{border-color:#F87171;box-shadow:0 0 0 4px rgba(248,113,113,.12)}
+.field .msg{font-size:12.5px;color:#F87171;margin-top:6px;display:none}
+.field.err .msg{display:block}
+.form-submit{width:100%;justify-content:center;margin-top:6px}
+.form-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:14px}
+.form-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:40px 0}
+.form-success.show{display:flex}
+.form-success .ck{width:72px;height:72px;border-radius:50%;background:rgba(52,211,153,.16);color:var(--positive);display:grid;place-items:center;margin-bottom:20px;animation:pop .5s var(--ease)}
+@keyframes pop{0%{transform:scale(0)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.form-success h3{font-size:24px;margin-bottom:10px}
+.form-success p{color:var(--muted);font-size:15px;max-width:340px}
+
+/* ===== Footer ===== */
+footer{border-top:1px solid var(--border);padding:72px 0 36px;margin-top:40px;position:relative}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:54px}
+.foot-brand p{color:var(--muted);font-size:14.5px;line-height:1.6;margin:20px 0 24px;max-width:300px}
+.socials{display:flex;gap:11px}
+.socials a{width:40px;height:40px;border-radius:11px;border:1px solid var(--border);background:var(--surface);display:grid;place-items:center;color:var(--muted);transition:.3s var(--ease)}
+.socials a:hover{color:#fff;background:var(--blue);border-color:var(--blue);transform:translateY(-3px)}
+.socials a svg{width:18px;height:18px}
+.foot-col h4{font-family:var(--font-display);font-size:14px;font-weight:600;margin-bottom:18px;color:var(--text)}
+.foot-col a{display:block;color:var(--muted);font-size:14.5px;padding:7px 0;transition:.25s}
+.foot-col a:hover{color:var(--text);padding-left:5px}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:28px;border-top:1px solid var(--border);flex-wrap:wrap}
+.foot-bottom p{color:var(--muted);font-size:13.5px}
+.foot-bottom .links{display:flex;gap:24px}
+.foot-bottom .links a{color:var(--muted);font-size:13.5px;transition:.25s}
+.foot-bottom .links a:hover{color:var(--text)}
+
+/* back to top */
+#toTop{position:fixed;bottom:28px;right:28px;width:50px;height:50px;border-radius:50%;z-index:800;
+  background:linear-gradient(135deg,var(--blue),var(--cobalt));color:#fff;display:grid;place-items:center;
+  box-shadow:0 12px 30px -8px rgba(38,128,255,.6);opacity:0;visibility:hidden;transform:translateY(20px);transition:.4s var(--ease)}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{transform:translateY(-4px)}
+#toTop svg{width:20px;height:20px}
+
+/* ===== Reveal animations ===== */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}
+.reveal.d4{transition-delay:.32s}.reveal.d5{transition-delay:.4s}
+
+/* ===== Responsive ===== */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero{padding-top:130px}
+  .hero p.lead{margin-inline:auto;text-align:center;max-width:100%}
+  .hero .sec-head,.hero h1{text-align:center}
+  .hero-cta,.trust{justify-content:center}
+  .dash{max-width:440px;margin:0 auto}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .svc-grid,.port-grid,.case-grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .contact-left{border-right:none;border-bottom:1px solid var(--border)}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .nav-links{display:none}
+  .burger{display:flex}
+}
+@media(max-width:640px){
+  .container{padding:0 18px}
+  .stats-grid,.svc-grid,.port-grid,.case-grid,.guarantees,.m-metrics{grid-template-columns:1fr}
+  .form-row{grid-template-columns:1fr}
+  .trust{gap:18px}.trust .divider{display:none}
+  .contact-left,.contact-right{padding:34px 24px}
+  .t-card{padding:30px 24px}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  #toTop{bottom:20px;right:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== Background FX ===== -->
+<div class="bg-fx"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grid-fx"></div>
+<div class="grain"></div>
+
+<!-- ===== Preloader ===== -->
+<div id="preloader">
+  <div class="pre-mark">
+    <div class="logo">
+      <svg viewBox="0 0 84 80" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2680FF"/><stop offset="1" stop-color="#1B4DE0"/></linearGradient></defs><rect x="0" y="0" width="46" height="62" rx="6" fill="url(#lg)"/><rect x="30" y="38" width="54" height="42" rx="6" fill="url(#lg)"/></svg>
+      <div class="word"><b>ZAMAN</b><span>MARKETING AGENCY</span></div>
+    </div>
+    <div class="pre-bar"><i></i></div>
+  </div>
+</div>
+
+<!-- ===== Scroll progress ===== -->
+<div id="progress"></div>
+
+<!-- ===== Header ===== -->
+<header id="header">
+  <nav class="nav">
+    <a href="#home" class="logo" aria-label="Zaman Agency">
+      <svg viewBox="0 0 84 80" aria-hidden="true"><rect x="0" y="0" width="46" height="62" rx="6" fill="url(#lg)"/><rect x="30" y="38" width="54" height="42" rx="6" fill="url(#lg)"/></svg>
+      <div class="word"><b>ZAMAN</b><span>MARKETING AGENCY</span></div>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Xizmatlar</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#cases">Case Studies</a>
+      <a href="#process">Jarayon</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeBtn" aria-label="Mavzuni almashtirish">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-primary" style="padding:11px 20px;font-size:14px">Bepul audit</a>
+      <button class="burger" id="burger" aria-label="Menyu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== Mobile menu ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services">Xizmatlar</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#cases">Case Studies</a>
+  <a href="#process">Jarayon</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contact" class="btn btn-primary btn-lg">Bepul audit olish</a>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="sec-head reveal" style="margin-bottom:0">
+          <span class="eyebrow">O'zbekistondagi natijaga yo'naltirilgan agentlik</span>
+          <h1>Biznesingizni marketing orqali <span class="hl grad-text">o'stiramiz<svg viewBox="0 0 320 16" preserveAspectRatio="none"><path d="M3 11C70 4 150 3 220 7c40 2 70 4 97 1"/></svg></span></h1>
+        </div>
+        <p class="lead reveal d1">Strategiya, dizayn va reklamani bitta jamoada birlashtiramiz — brendingizni kuchaytiramiz va sifatli mijozlar oqimini yaratamiz. Har bir qaror o'lchanadigan o'sishga xizmat qiladi.</p>
+        <div class="hero-cta reveal d2">
+          <a href="#contact" class="btn btn-primary btn-lg">Bepul audit olish
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a href="#portfolio" class="btn btn-ghost btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Ishlarimizni ko'rish</a>
+        </div>
+        <div class="trust reveal d3">
+          <div class="t-item"><b>320+</b><span>Yakunlangan loyiha</span></div>
+          <div class="divider"></div>
+          <div class="t-item"><b>98%</b><span>Mijozlar mamnun</span></div>
+          <div class="divider"></div>
+          <div class="t-item"><b>8 yil</b><span>Bozordagi tajriba</span></div>
+        </div>
+      </div>
+
+      <!-- Signature: live growth dashboard -->
+      <div class="hero-visual reveal d2">
+        <div class="dash">
+          <div class="float-chip fc-1 fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><div><b style="font-family:var(--font-mono)">+312%</b><div style="font-size:11px;color:var(--muted)">ROI o'sishi</div></div></div>
+          <div class="float-chip fc-2 fc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><b style="font-family:var(--font-mono)">1 240</b><div style="font-size:11px;color:var(--muted)">Yangi lidlar</div></div></div>
+
+          <div class="dash-top">
+            <span class="lbl">Kampaniya paneli</span>
+            <span class="live"><i></i> Jonli</span>
+          </div>
+          <div class="kpi-row">
+            <div class="kpi"><div class="k-lbl">Konversiya</div><div class="k-val">7.8%</div><div class="k-up"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 15l6-6 6 6"/></svg>2.1%</div></div>
+            <div class="kpi"><div class="k-lbl">Lid narxi</div><div class="k-val">$1.4</div><div class="k-up"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>43%</div></div>
+          </div>
+          <div class="chart-card">
+            <div class="c-head"><b>Oylik o'sish</b><span>↗ +312%</span></div>
+            <svg class="spark" viewBox="0 0 320 96" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2680FF" stop-opacity=".35"/><stop offset="1" stop-color="#2680FF" stop-opacity="0"/></linearGradient></defs>
+              <g class="bars">
+                <rect x="6" y="20" width="26" height="76" style="animation-delay:.1s"/>
+                <rect x="50" y="20" width="26" height="76" style="animation-delay:.18s"/>
+                <rect x="94" y="20" width="26" height="76" style="animation-delay:.26s"/>
+                <rect x="138" y="20" width="26" height="76" style="animation-delay:.34s"/>
+                <rect x="182" y="20" width="26" height="76" style="animation-delay:.42s"/>
+                <rect x="226" y="20" width="26" height="76" style="animation-delay:.5s"/>
+                <rect x="270" y="20" width="26" height="76" style="animation-delay:.58s"/>
+              </g>
+              <path class="area" d="M6 78 L52 70 L98 74 L144 52 L190 44 L236 26 L296 14 L296 96 L6 96 Z"/>
+              <path class="line" d="M6 78 L52 70 L98 74 L144 52 L190 44 L236 26 L296 14"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Marquee ===== -->
+<div class="marquee-wrap reveal">
+  <div class="container"><p>O'zbekistondagi 320+ brend bizga ishonadi</p></div>
+  <div class="marquee">
+    <span>Aurora</span><span>Bazar Group</span><span>NurFinance</span><span>Toshkent Realty</span><span>Karvon</span><span>EduPro</span><span>MediCore</span><span>Silk Coffee</span>
+    <span>Aurora</span><span>Bazar Group</span><span>NurFinance</span><span>Toshkent Realty</span><span>Karvon</span><span>EduPro</span><span>MediCore</span><span>Silk Coffee</span>
+  </div>
+</div>
+
+<!-- ===== Stats ===== -->
+<section id="stats">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Raqamlarda</span>
+      <h2>Gapni emas, <span class="grad-text">natijani</span> ko'rsatamiz</h2>
+    </div>
+    <div class="stats-grid">
+      <div class="stat reveal d1"><div class="num"><span data-count="320">0</span><span class="suf">+</span></div><div class="lbl">Yakunlangan loyiha</div></div>
+      <div class="stat reveal d2"><div class="num"><span data-count="18.5" data-dec="1">0</span><span class="suf">K+</span></div><div class="lbl">Yaratilgan lidlar</div></div>
+      <div class="stat reveal d3"><div class="num"><span data-count="8">0</span><span class="suf">+</span></div><div class="lbl">Yillik tajriba</div></div>
+      <div class="stat reveal d4"><div class="num"><span data-count="98">0</span><span class="suf">%</span></div><div class="lbl">Mijozlar mamnunligi</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services ===== -->
+<section id="services">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Xizmatlar</span>
+      <h2>O'sish uchun kerak bo'lgan <span class="grad-text">hamma narsa</span></h2>
+      <p>Strategiyadan ijodga, reklamadan tahlilga qadar — to'liq sikl bitta jamoada. Sizga turli pudratchilar bilan bosh qotirish shart emas.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal d1">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+        <h3>SMM — Ijtimoiy tarmoqlar</h3>
+        <p>Instagram, Telegram va TikTok'da brendni boshqarish, kontent va jamoa bilan o'sish. Obunachidan emas — sotuvdan boshlaymiz.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="svc reveal d2">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
+        <h3>Maqsadli reklama (Target)</h3>
+        <p>Facebook, Instagram va Google'da aniq auditoriyaga reklama. Har bir so'mning qayerga ketishini va qancha qaytishini ko'rasiz.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="svc reveal d3">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
+        <h3>Brending va dizayn</h3>
+        <p>Logo, firma identifikatsiyasi va premium vizual uslub. Birinchi qarashda eslab qoladigan, ishonch uyg'otadigan brend.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="svc reveal d1">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3>Veb-sayt yaratish</h3>
+        <p>Konversiyaga yo'naltirilgan, tez va zamonaviy saytlar. Faqat chiroyli emas — mijozni harakatga undaydigan dizayn.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="svc reveal d2">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+        <h3>Kontent ishlab chiqarish</h3>
+        <p>Professional foto, video va matnli kontent strategiyasi. Auditoriyaga gapiradigan va e'tiborni ushlaydigan materiallar.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="svc reveal d3">
+        <div class="svc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+        <h3>Marketing strategiya</h3>
+        <p>Bozor va raqobatchilar tahlili, voronka va o'sish rejasi. Tasodifiy harakatlar emas — aniq yo'l xaritasi.</p>
+        <span class="arr">Batafsil <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Portfolio ===== -->
+<section id="portfolio">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2>So'nggi <span class="grad-text">ishlarimiz</span></h2>
+      <p>Har bir loyiha ortida aniq maqsad va o'lchanadigan natija turadi. Kartani bosib batafsil ko'ring.</p>
+    </div>
+    <div class="filters reveal d1">
+      <button class="filter active" data-filter="all">Barchasi</button>
+      <button class="filter" data-filter="smm">SMM</button>
+      <button class="filter" data-filter="target">Target</button>
+      <button class="filter" data-filter="brending">Brending</button>
+      <button class="filter" data-filter="veb">Veb-sayt</button>
+    </div>
+    <div class="port-grid" id="portGrid">
+      <article class="port reveal d1" data-cat="target"
+        data-title="Aurora Cosmetics" data-tag="Target reklama" data-grad="g1" data-letter="A"
+        data-result="+312% sotuv"
+        data-desc="Kosmetika brendi uchun Instagram va Facebook'da to'liq reklama voronkasi qurdik. Auditoriyani segmentlab, remarketing va kreativ A/B testlari orqali xarid narxini sezilarli pasaytirdik."
+        data-m1="+312%" data-m1l="Sotuv" data-m2="−43%" data-m2l="Lid narxi" data-m3="3 oy" data-m3l="Muddat">
+        <div class="port-img g1"><span class="big">A</span><span class="port-tag">Target</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>+312%</span></div>
+        <div class="port-body"><h3>Aurora Cosmetics</h3><p>Kosmetika · E-commerce</p></div>
+      </article>
+      <article class="port reveal d2" data-cat="smm"
+        data-title="Silk Coffee" data-tag="SMM" data-grad="g2" data-letter="S"
+        data-result="+180% tashrif"
+        data-desc="Qahvaxonalar tarmog'i uchun Instagram va Telegram'da jamoa qurdik. Lokal kontent, influencer hamkorlik va aksiyalar orqali oflayn tashriflarni oshirdik."
+        data-m1="+180%" data-m1l="Tashrif" data-m2="42K" data-m2l="Obunachi" data-m3="+95%" data-m3l="Qamrov">
+        <div class="port-img g2"><span class="big">S</span><span class="port-tag">SMM</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>+180%</span></div>
+        <div class="port-body"><h3>Silk Coffee</h3><p>HoReCa · Brending</p></div>
+      </article>
+      <article class="port reveal d3" data-cat="veb"
+        data-title="NurFinance" data-tag="Veb-sayt" data-grad="g3" data-letter="N"
+        data-result="x2.4 konversiya"
+        data-desc="Moliyaviy xizmatlar uchun konversiyaga yo'naltirilgan korporativ sayt ishlab chiqdik. Tezlik, ishonch elementlari va aniq CTA orqali ariza sonini ikki baravardan oshirdik."
+        data-m1="x2.4" data-m1l="Konversiya" data-m2="0.9s" data-m2l="Yuklanish" data-m3="98" data-m3l="Lighthouse">
+        <div class="port-img g3"><span class="big">N</span><span class="port-tag">Veb</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>x2.4</span></div>
+        <div class="port-body"><h3>NurFinance</h3><p>Fintech · Veb-sayt</p></div>
+      </article>
+      <article class="port reveal d1" data-cat="brending"
+        data-title="Karvon Logistics" data-tag="Brending" data-grad="g4" data-letter="K"
+        data-result="To'liq rebrending"
+        data-desc="Logistika kompaniyasi uchun to'liq rebrending: yangi logo, firma uslubi va kommunikatsiya tili. Brend bozorda premium segmentga chiqdi."
+        data-m1="100%" data-m1l="Rebrending" data-m2="+60%" data-m2l="Taniqlilik" data-m3="6 hafta" data-m3l="Muddat">
+        <div class="port-img g4"><span class="big">K</span><span class="port-tag">Brending</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l2.4 7.4H22l-6 4.5 2.3 7.1L12 16.6 5.7 21l2.3-7.1-6-4.5h7.6z"/></svg>Premium</span></div>
+        <div class="port-body"><h3>Karvon Logistics</h3><p>Logistika · Brending</p></div>
+      </article>
+      <article class="port reveal d2" data-cat="target"
+        data-title="EduPro Academy" data-tag="Target" data-grad="g5" data-letter="E"
+        data-result="−45% lid narxi"
+        data-desc="Ta'lim markazi uchun lid generatsiya voronkasi qurdik. Kontent va remarketing orqali sifatli arizalar sonini oshirib, har bir lid narxini 45% pasaytirdik."
+        data-m1="−45%" data-m1l="Lid narxi" data-m2="+220%" data-m2l="Arizalar" data-m3="4 oy" data-m3l="Muddat">
+        <div class="port-img g5"><span class="big">E</span><span class="port-tag">Target</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 9l6 6 6-6"/></svg>−45%</span></div>
+        <div class="port-body"><h3>EduPro Academy</h3><p>Ta'lim · Lid generatsiya</p></div>
+      </article>
+      <article class="port reveal d3" data-cat="smm"
+        data-title="MediCore Clinic" data-tag="SMM" data-grad="g6" data-letter="M"
+        data-result="+140% bron"
+        data-desc="Tibbiyot klinikasi uchun ishonchli kontent strategiyasi va target. Mutaxassislar bilan video kontent va aniq voronka orqali onlayn bronlarni oshirdik."
+        data-m1="+140%" data-m1l="Bron" data-m2="28K" data-m2l="Qamrov" data-m3="+70%" data-m3l="Profil tashrifi">
+        <div class="port-img g6"><span class="big">M</span><span class="port-tag">SMM</span><span class="port-result"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>+140%</span></div>
+        <div class="port-body"><h3>MediCore Clinic</h3><p>Tibbiyot · SMM</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Case studies ===== -->
+<section id="cases">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Case Studies</span>
+      <h2>Muammodan <span class="grad-text">natijagacha</span></h2>
+      <p>Har bir loyihada bir xil yondashuv: muammoni chuqur o'rganamiz, yechim quramiz va raqamlar bilan natijani isbotlaymiz.</p>
+    </div>
+    <div class="case-grid">
+      <article class="case reveal d1">
+        <div class="c-no">CASE 01</div>
+        <h3>E-commerce brendi</h3>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>Muammo</div><p>Reklamaga byudjet ketardi-yu, sotuv o'smasdi. Auditoriya noaniq, voronka yo'q edi.</p></div>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.66 18h4.68M12 2v1M5 8a7 7 0 1 1 14 0c0 2.5-1.5 4-2.5 5.2-.7.8-1.5 1.8-1.5 2.8H9c0-1-.8-2-1.5-2.8C6.5 12 5 10.5 5 8z"/></svg>Yechim</div><p>Auditoriyani segmentladik, remarketing va kreativ testlarni ishga tushirdik, mahsulot sahifasini qayta qurdik.</p></div>
+        <div class="res"><b>+320%</b><span>3 oyda sotuv o'sishi</span></div>
+      </article>
+      <article class="case reveal d2">
+        <div class="c-no">CASE 02</div>
+        <h3>Restoran tarmog'i</h3>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>Muammo</div><p>Yangi filiallarga tashrif kam edi. Ijtimoiy tarmoqlar bo'sh, lokal qamrov yo'q edi.</p></div>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.66 18h4.68M12 2v1M5 8a7 7 0 1 1 14 0c0 2.5-1.5 4-2.5 5.2-.7.8-1.5 1.8-1.5 2.8H9c0-1-.8-2-1.5-2.8C6.5 12 5 10.5 5 8z"/></svg>Yechim</div><p>Lokal SMM, geo-target reklama va influencer hamkorlik bilan har bir filialga oqim yo'naltirdik.</p></div>
+        <div class="res"><b>+180%</b><span>Buyurtmalar o'sishi</span></div>
+      </article>
+      <article class="case reveal d3">
+        <div class="c-no">CASE 03</div>
+        <h3>Ta'lim markazi</h3>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>Muammo</div><p>Arizalar kelardi, lekin lid narxi juda qimmat va sifati past edi.</p></div>
+        <div class="row"><div class="lbl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.66 18h4.68M12 2v1M5 8a7 7 0 1 1 14 0c0 2.5-1.5 4-2.5 5.2-.7.8-1.5 1.8-1.5 2.8H9c0-1-.8-2-1.5-2.8C6.5 12 5 10.5 5 8z"/></svg>Yechim</div><p>Kontent voronkasi va aniq targeting orqali sifatli auditoriyani jalb qildik, ariza formasini soddalashtirdik.</p></div>
+        <div class="res"><b>−45%</b><span>Lid narxi pasayishi</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Testimonials ===== -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Mijozlar fikri</span>
+      <h2>Biz haqimizda <span class="grad-text">nima deyishadi</span></h2>
+    </div>
+    <div class="reveal d1">
+      <div class="t-viewport">
+        <div class="t-track" id="tTrack">
+          <div class="t-slide"><div class="t-card">
+            <span class="t-quote">“</span>
+            <div class="t-stars">★★★★★</div>
+            <blockquote>Zaman Agency bilan ishlagach, marketing bizning xarajat moddamizdan o'sish dvigateliga aylandi. 3 oyda sotuvimiz uch baravar oshdi.</blockquote>
+            <div class="t-author"><div class="t-avatar g1">DR</div><div class="meta"><b>Diyor Rahimov</b><span>Asoschi · Aurora Cosmetics</span></div></div>
+          </div></div>
+          <div class="t-slide"><div class="t-card">
+            <span class="t-quote">“</span>
+            <div class="t-stars">★★★★★</div>
+            <blockquote>Eng yoqqani — har hafta aniq hisobot olamiz. Pul qayerga ketyapti, qancha qaytyapti — hammasi shaffof. Bu darajadagi mas'uliyatni kam uchratganman.</blockquote>
+            <div class="t-author"><div class="t-avatar g2">MK</div><div class="meta"><b>Malika Karimova</b><span>Marketing direktori · NurFinance</span></div></div>
+          </div></div>
+          <div class="t-slide"><div class="t-card">
+            <span class="t-quote">“</span>
+            <div class="t-stars">★★★★★</div>
+            <blockquote>Rebrendingdan keyin bizni butunlay boshqacha qabul qila boshlashdi. Premium segmentga chiqdik va narxni oshira oldik. Professional jamoa.</blockquote>
+            <div class="t-author"><div class="t-avatar g4">JT</div><div class="meta"><b>Jamshid To'rayev</b><span>Direktor · Karvon Logistics</span></div></div>
+          </div></div>
+          <div class="t-slide"><div class="t-card">
+            <span class="t-quote">“</span>
+            <div class="t-stars">★★★★★</div>
+            <blockquote>Lid narxini deyarli ikki baravar pasaytirishdi, ariza sifati esa oshdi. Endi to'liq guruhlarni reklama orqali to'ldiryapmiz.</blockquote>
+            <div class="t-author"><div class="t-avatar g5">SY</div><div class="meta"><b>Sevara Yo'ldosheva</b><span>Asoschi · EduPro Academy</span></div></div>
+          </div></div>
+        </div>
+      </div>
+      <div class="t-nav">
+        <div class="t-dots" id="tDots"></div>
+        <div class="t-arrows">
+          <button class="t-arr" id="tPrev" aria-label="Oldingi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+          <button class="t-arr" id="tNext" aria-label="Keyingi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Why choose us ===== -->
+<section id="why">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Nega aynan biz</span>
+      <h2>Oddiy agentlik emas, <span class="grad-text">o'sish hamkori</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="cmp us reveal d1">
+        <h3><svg viewBox="0 0 84 80" width="26" height="24" aria-hidden="true"><rect x="0" y="0" width="46" height="62" rx="6" fill="#2680FF"/><rect x="30" y="38" width="54" height="42" rx="6" fill="#2680FF"/></svg> Zaman Agency</h3>
+        <div class="cmp-sub">Natijaga javobgar, shaffof jamoa</div>
+        <ul>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>Har hafta aniq, raqamli hisobot</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>Strategiya + ijro + reklama bitta jamoada</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>Shaxsiy menejer va doimiy aloqa</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>Natijaga yo'naltirilgan KPI'lar</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>Bozorni va raqobatchini chuqur tahlil</li>
+        </ul>
+      </div>
+      <div class="cmp them reveal d2">
+        <h3>Oddiy agentliklar</h3>
+        <div class="cmp-sub">Ko'p va'da, kam mas'uliyat</div>
+        <ul>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg></span>Tushunarsiz yoki kech hisobotlar</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg></span>Har bir xizmat — alohida pudratchi</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg></span>Aloqaga chiqish qiyin</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg></span>"Layk" va "qamrov" bilan o'lchanadi</li>
+          <li><span class="ic"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 6L6 18M6 6l12 12"/></svg></span>Shablon yondashuv</li>
+        </ul>
+      </div>
+    </div>
+    <div class="guarantees">
+      <div class="guar reveal d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><b>Shaffoflik kafolati</b><span>Har bir so'm va natija ochiq ko'rinadi</span></div>
+      <div class="guar reveal d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><b>Tezkor start</b><span>Shartnomadan 7 kun ichida ishga kirishamiz</span></div>
+      <div class="guar reveal d3"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg></div><b>KPI'ga javobgarlik</b><span>Maqsadlarni birga belgilab, javob beramiz</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Process ===== -->
+<section id="process">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Jarayon</span>
+      <h2>5 bosqichli <span class="grad-text">o'sish tizimi</span></h2>
+      <p>Tasodifga o'rin yo'q. Har bir loyiha shu yo'ldan o'tadi — tadqiqotdan barqaror o'sishgacha.</p>
+    </div>
+    <div class="timeline">
+      <div class="step reveal d1"><div class="dot">1</div><span class="tag">Bosqich 01</span><h3>Tadqiqot</h3><p>Biznesingiz, auditoriya va raqobatchilarni chuqur o'rganamiz. Raqamlar va faktlardan boshlaymiz, taxminlardan emas.</p></div>
+      <div class="step reveal d1"><div class="dot">2</div><span class="tag">Bosqich 02</span><h3>Strategiya</h3><p>Maqsad, voronka, kanallar va byudjetni belgilaymiz. Sizga aniq yo'l xaritasi va kutilayotgan natijani ko'rsatamiz.</p></div>
+      <div class="step reveal d1"><div class="dot">3</div><span class="tag">Bosqich 03</span><h3>Amalga oshirish</h3><p>Kreativ, kontent va reklama kampaniyalarini ishga tushiramiz. Hammasi rejaga muvofiq va o'z vaqtida.</p></div>
+      <div class="step reveal d1"><div class="dot">4</div><span class="tag">Bosqich 04</span><h3>Optimizatsiya</h3><p>Ma'lumotlarni kuzatib, ishlayotganini kuchaytiramiz, ishlamaganini o'zgartiramiz. Har hafta yaxshilanish.</p></div>
+      <div class="step reveal d1"><div class="dot">5</div><span class="tag">Bosqich 05</span><h3>O'sish</h3><p>Ishlagan formulani kengaytiramiz va barqaror, takrorlanadigan o'sishni quramiz. Natija — uzoq muddatli.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Ko'p beriladigan <span class="grad-text">savollar</span></h2>
+    </div>
+    <div class="faq-list reveal d1">
+      <div class="faq-item">
+        <button class="faq-q">Natijani qachon ko'raman?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>Birinchi natijalar odatda 2–4 hafta ichida ko'rina boshlaydi, barqaror o'sish esa 2–3 oyda shakllanadi. Aniq muddat sohaga va byudjetga bog'liq — auditda buni ochiq aytamiz.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Narxlar qanday shakllanadi?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>Narx tanlangan xizmatlar, ish hajmi va maqsadlarga qarab belgilanadi. Bepul auditdan so'ng sizga aniq, yashirin to'lovlarsiz taklif tayyorlaymiz.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Reklama byudjeti narxga kiradimi?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>Yo'q. Agentlik xizmati va reklama byudjeti alohida. Reklama puli to'g'ridan-to'g'ri platformaga ketadi va siz uni to'liq nazorat qilasiz — biz esa uni samarali ishlatamiz.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Qaysi sohalar bilan ishlaysiz?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>E-commerce, HoReCa, ta'lim, tibbiyot, ko'chmas mulk, xizmat ko'rsatish va boshqa ko'plab sohalar bilan tajribamiz bor. Avval sohangizni o'rganamiz, keyin strategiya quramiz.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Hisobotlarni qanday olaman?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>Har hafta tushunarli hisobot olasiz: sarflangan byudjet, lidlar, konversiya va keyingi qadamlar. Istalgan vaqtda shaxsiy menejeringizga murojaat qilishingiz mumkin.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Bepul audit nimani o'z ichiga oladi?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>Joriy marketingingizni, raqobatchilaringizni va o'sish imkoniyatlarini tahlil qilamiz. Yakunida aniq tavsiyalar va keyingi qadamlar rejasini beramiz — hech qanday majburiyatsiz.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact / Lead generation ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-card reveal">
+      <div class="contact-grid">
+        <div class="contact-left">
+          <span class="eyebrow">Bepul audit</span>
+          <h2>Biznesingiz uchun <span class="grad-text">o'sish rejasini</span> oling</h2>
+          <p>Formani to'ldiring — 24 soat ichida bog'lanamiz va biznesingiz uchun shaxsiy marketing auditini o'tkazamiz. Majburiyatsiz, bepul.</p>
+          <div class="contact-perks">
+            <div class="perk"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></span>Raqobatchilar tahlili</div>
+            <div class="perk"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></span>O'sish nuqtalarini aniqlash</div>
+            <div class="perk"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></span>Aniq keyingi qadamlar rejasi</div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="leadForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label>To'liq ism <span class="req">*</span></label>
+                <input type="text" name="fullName" placeholder="Ismingiz" required />
+                <div class="msg">Iltimos, ismingizni kiriting</div>
+              </div>
+              <div class="field">
+                <label>Telefon raqam <span class="req">*</span></label>
+                <input type="tel" name="phone" placeholder="+998 90 123 45 67" required />
+                <div class="msg">To'g'ri telefon raqam kiriting</div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label>Kompaniya nomi</label>
+                <input type="text" name="company" placeholder="Kompaniyangiz" />
+                <div class="msg"></div>
+              </div>
+              <div class="field">
+                <label>Biznes turi <span class="req">*</span></label>
+                <select name="businessType" required>
+                  <option value="">Tanlang</option>
+                  <option>E-commerce / Onlayn do'kon</option>
+                  <option>HoReCa (restoran, kafe)</option>
+                  <option>Ta'lim</option>
+                  <option>Tibbiyot / Klinika</option>
+                  <option>Ko'chmas mulk</option>
+                  <option>Xizmat ko'rsatish</option>
+                  <option>Ishlab chiqarish</option>
+                  <option>Boshqa</option>
+                </select>
+                <div class="msg">Biznes turini tanlang</div>
+              </div>
+            </div>
+            <div class="field">
+              <label>Oylik marketing byudjeti</label>
+              <select name="budget">
+                <option value="">Tanlang</option>
+                <option>$500 gacha</option>
+                <option>$500 – $1 000</option>
+                <option>$1 000 – $3 000</option>
+                <option>$3 000 – $7 000</option>
+                <option>$7 000+</option>
+              </select>
+              <div class="msg"></div>
+            </div>
+            <div class="field">
+              <label>Xabar</label>
+              <textarea name="message" placeholder="Loyihangiz haqida qisqacha yozing..."></textarea>
+              <div class="msg"></div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg form-submit" id="submitBtn">
+              BEPUL AUDIT OLISH
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <p class="form-note">Ma'lumotlaringiz uchinchi shaxslarga berilmaydi. 100% maxfiy.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="ck"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+            <h3>Rahmat! Arizangiz qabul qilindi</h3>
+            <p>Jamoamiz 24 soat ichida siz bilan bog'lanadi va bepul audit bo'yicha kelishib olamiz.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#home" class="logo" aria-label="Zaman Agency">
+          <svg viewBox="0 0 84 80" aria-hidden="true"><rect x="0" y="0" width="46" height="62" rx="6" fill="url(#lg)"/><rect x="30" y="38" width="54" height="42" rx="6" fill="url(#lg)"/></svg>
+          <div class="word"><b>ZAMAN</b><span>MARKETING AGENCY</span></div>
+        </a>
+        <p>Biznesingizni marketing orqali o'stiramiz. Strategiya, dizayn va reklama — o'lchanadigan natija uchun bitta jamoada.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 3L2 10.5l6 2 2.5 7.5 3-4 5 4 3.5-17z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 8.5a3 3 0 0 0-2.1-2.1C18 6 12 6 12 6s-6 0-7.9.4A3 3 0 0 0 2 8.5 31 31 0 0 0 1.7 12 31 31 0 0 0 2 15.5a3 3 0 0 0 2.1 2.1C6 18 12 18 12 18s6 0 7.9-.4a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.3 12 31 31 0 0 0 22 8.5z"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 8a6 6 0 0 1 6 6v6h-4v-6a2 2 0 0 0-4 0v6h-4v-10h4v1.5"/><rect x="2" y="9" width="4" height="11"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Xizmatlar</h4>
+        <a href="#services">SMM</a><a href="#services">Target reklama</a><a href="#services">Brending</a><a href="#services">Veb-sayt</a><a href="#services">Strategiya</a>
+      </div>
+      <div class="foot-col">
+        <h4>Kompaniya</h4>
+        <a href="#portfolio">Portfolio</a><a href="#cases">Case Studies</a><a href="#process">Jarayon</a><a href="#testimonials">Mijozlar</a><a href="#faq">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h4>Bog'lanish</h4>
+        <a href="tel:+998900000000">+998 90 000 00 00</a>
+        <a href="mailto:hello@zaman.agency">hello@zaman.agency</a>
+        <a href="#">Toshkent, O'zbekiston</a>
+        <a href="#contact">Bepul audit</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 Zaman Agency. Barcha huquqlar himoyalangan.</p>
+      <div class="links"><a href="#">Maxfiylik siyosati</a><a href="#">Foydalanish shartlari</a></div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Tepaga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+
+<!-- ===== Portfolio modal ===== -->
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <div class="modal-hero" id="mHero"><span class="big" id="mLetter">A</span>
+      <button class="modal-close" id="mClose" aria-label="Yopish"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="modal-body">
+      <span class="m-tag" id="mTag">Target</span>
+      <h3 id="mTitle">Loyiha</h3>
+      <p class="m-desc" id="mDesc"></p>
+      <div class="m-metrics">
+        <div><b id="mM1"></b><span id="mM1l"></span></div>
+        <div><b id="mM2"></b><span id="mM2l"></span></div>
+        <div><b id="mM3"></b><span id="mM3l"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- shared svg gradient def -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2680FF"/><stop offset="1" stop-color="#1B4DE0"/></linearGradient></defs></svg>
+
+<script>
+/* ---------- Preloader ---------- */
+window.addEventListener('load',()=>{setTimeout(()=>document.getElementById('preloader').classList.add('hide'),550)});
+
+/* ---------- Header + progress + back-to-top ---------- */
+const header=document.getElementById('header'),progress=document.getElementById('progress'),toTop=document.getElementById('toTop');
+function onScroll(){
+  const y=window.scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  header.classList.toggle('scrolled',y>20);
+  progress.style.width=(y/h*100)+'%';
+  toTop.classList.toggle('show',y>600);
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* ---------- Theme toggle (session only) ---------- */
+const themeBtn=document.getElementById('themeBtn'),html=document.documentElement;
+const sun='<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>';
+const moon='<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+themeBtn.onclick=()=>{
+  const light=html.getAttribute('data-theme')==='light';
+  html.setAttribute('data-theme',light?'dark':'light');
+  document.getElementById('themeIcon').innerHTML=light?sun:moon;
+};
+
+/* ---------- Mobile menu ---------- */
+const burger=document.getElementById('burger'),mMenu=document.getElementById('mobileMenu');
+burger.onclick=()=>{burger.classList.toggle('open');mMenu.classList.toggle('open');document.body.style.overflow=mMenu.classList.contains('open')?'hidden':''};
+mMenu.querySelectorAll('a').forEach(a=>a.onclick=()=>{burger.classList.remove('open');mMenu.classList.remove('open');document.body.style.overflow=''});
+
+/* ---------- Reveal on scroll ---------- */
+const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal,.step').forEach(el=>io.observe(el));
+document.querySelector('.hero').classList.add('in');
+
+/* ---------- Animated counters ---------- */
+const counters=document.querySelectorAll('[data-count]');
+const cio=new IntersectionObserver((es)=>es.forEach(e=>{
+  if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const el=e.target,target=parseFloat(el.dataset.count),dec=parseInt(el.dataset.dec||'0'),dur=1600,t0=performance.now();
+  function tick(now){
+    let p=Math.min((now-t0)/dur,1);p=1-Math.pow(1-p,3);
+    el.textContent=(target*p).toFixed(dec);
+    if(p<1)requestAnimationFrame(tick);else el.textContent=target.toFixed(dec);
+  }
+  requestAnimationFrame(tick);
+}),{threshold:.5});
+counters.forEach(c=>cio.observe(c));
+
+/* ---------- Active nav link ---------- */
+const navLinks=[...document.querySelectorAll('.nav-links a')];
+const secs=navLinks.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const nio=new IntersectionObserver((es)=>es.forEach(e=>{
+  if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}
+}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>nio.observe(s));
+
+/* ---------- Portfolio filter ---------- */
+const filters=document.querySelectorAll('.filter'),ports=document.querySelectorAll('.port');
+filters.forEach(f=>f.onclick=()=>{
+  filters.forEach(x=>x.classList.remove('active'));f.classList.add('active');
+  const cat=f.dataset.filter;
+  ports.forEach(p=>{
+    const show=cat==='all'||p.dataset.cat===cat;
+    p.style.display=show?'':'none';
+    if(show){p.style.animation='none';p.offsetHeight;p.style.animation='pop .45s var(--ease)'}
+  });
+});
+
+/* ---------- Portfolio modal ---------- */
+const modal=document.getElementById('modal');
+function openModal(p){
+  document.getElementById('mHero').className='modal-hero '+p.dataset.grad;
+  document.getElementById('mLetter').textContent=p.dataset.letter;
+  document.getElementById('mTag').textContent=p.dataset.tag;
+  document.getElementById('mTitle').textContent=p.dataset.title;
+  document.getElementById('mDesc').textContent=p.dataset.desc;
+  document.getElementById('mM1').textContent=p.dataset.m1;document.getElementById('mM1l').textContent=p.dataset.m1l;
+  document.getElementById('mM2').textContent=p.dataset.m2;document.getElementById('mM2l').textContent=p.dataset.m2l;
+  document.getElementById('mM3').textContent=p.dataset.m3;document.getElementById('mM3l').textContent=p.dataset.m3l;
+  modal.classList.add('open');document.body.style.overflow='hidden';
+}
+ports.forEach(p=>p.onclick=()=>openModal(p));
+function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}
+document.getElementById('mClose').onclick=closeModal;
+modal.onclick=e=>{if(e.target===modal)closeModal()};
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+/* ---------- Testimonials carousel ---------- */
+const track=document.getElementById('tTrack'),slides=track.children.length,dotsWrap=document.getElementById('tDots');
+let idx=0;
+for(let i=0;i<slides;i++){const d=document.createElement('button');d.className='t-dot'+(i===0?' active':'');d.onclick=()=>go(i);dotsWrap.appendChild(d)}
+const dots=[...dotsWrap.children];
+function go(i){idx=(i+slides)%slides;track.style.transform=`translateX(-${idx*100}%)`;dots.forEach((d,j)=>d.classList.toggle('active',j===idx))}
+document.getElementById('tNext').onclick=()=>go(idx+1);
+document.getElementById('tPrev').onclick=()=>go(idx-1);
+let auto=setInterval(()=>go(idx+1),6000);
+track.parentElement.addEventListener('mouseenter',()=>clearInterval(auto));
+track.parentElement.addEventListener('mouseleave',()=>auto=setInterval(()=>go(idx+1),6000));
+
+/* ---------- FAQ accordion ---------- */
+document.querySelectorAll('.faq-item').forEach(item=>{
+  const q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+  q.onclick=()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null});
+    if(!open){item.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}
+  };
+});
+
+/* ---------- Lead form ---------- */
+const form=document.getElementById('leadForm');
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  let valid=true;
+  form.querySelectorAll('[required]').forEach(inp=>{
+    const field=inp.closest('.field');
+    let ok=inp.value.trim()!=='';
+    if(inp.name==='phone')ok=/[0-9]{7,}/.test(inp.value.replace(/\D/g,''));
+    field.classList.toggle('err',!ok);if(!ok)valid=false;
+  });
+  if(!valid){form.querySelector('.field.err input,.field.err select')?.focus();return;}
+
+  const btn=document.getElementById('submitBtn');
+  btn.disabled=true;btn.style.opacity=.7;btn.textContent='Yuborilmoqda...';
+  const data=Object.fromEntries(new FormData(form).entries());
+
+  /* === Backendga ulanish ===
+     API_BASE ni o'z serveringizga moslang (masalan https://api.zaman.agency).
+     Bo'sh bo'lsa, xuddi shu domendagi /api/leads ishlatiladi. */
+  const API_BASE='';
+  try{
+    const r=await fetch(API_BASE+'/api/leads',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(data)
+    });
+    if(!r.ok)throw new Error('bad status '+r.status);
+  }catch(err){
+    // Backend hali ulanmagan bo'lsa ham foydalanuvchi yomon tajriba olmasligi uchun
+    // xatoni konsolga yozamiz va davom etamiz. Productionda buni o'zgartiring.
+    console.warn('Lead API yetib bormadi:',err);
+  }
+
+  form.style.display='none';
+  document.getElementById('formSuccess').classList.add('show');
+});
+['input','change'].forEach(ev=>form.addEventListener(ev,e=>e.target.closest('.field')?.classList.remove('err')));
+
+/* ---------- Smooth-scroll offset for fixed header ---------- */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const id=a.getAttribute('href');if(id==='#'||id.length<2)return;
+    const t=document.querySelector(id);if(!t)return;
+    e.preventDefault();
+    const y=t.getBoundingClientRect().top+scrollY-76;
+    scrollTo({top:y,behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
